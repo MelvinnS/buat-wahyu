@@ -1,0 +1,11 @@
+- [ ] Explore needed code references (controllers/models) for dashboard modifications
+- [ ] Confirm where to initialize intl date formatting for 'Locale data has not been initialized'
+- [ ] Update customer_dashboard_page.dart:
+  - [ ] Remove/replace current custom line chart with custom BarChart widget
+  - [ ] Add top Card showing count of unpaid bills (paid == false) from fetched /bills/me data
+  - [ ] Ensure reactivity via Obx (including count, chart data, loading/error)
+  - [ ] Ensure HTTP GET /bills/me is called reactively using token from AuthController (preferably in controller layer)
+- [ ] Update/extend CustomerBillingController (or create a dashboard-specific controller) to compute unpaid count and provide bar-chart data
+- [ ] Implement initializeDateFormatting('id_ID') in the correct safe place (main.dart before runApp)
+- [ ] Run flutter analyze / test (if available)
+
